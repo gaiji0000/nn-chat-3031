@@ -17,3 +17,4 @@ COPY . /app
 RUN yarn install
 
 CMD ["sh", "run.sh"]
+
